@@ -1,27 +1,17 @@
-## Thomas Richard-Leclerc
+# Thomas Richard-Leclerc
 
 En reconversion vers l'intelligence artificielle et la data.
-
 Objectif : Bachelor 3 IA & Data en alternance, rentrée septembre 2027.
 
-### Ce que je construis
+J'apprends en public : chaque compétence travaillée donne lieu à un projet versionné ici.
 
-J'apprends en public. Chaque compétence acquise donne lieu à un projet versionné ici.
+**Portfolio : [thomas-richardleclerc.github.io](https://thomas-richardleclerc.github.io/)**
 
-| Domaine | Statut |
-|---|---|
-| Git & GitHub | Acquis |
-| Agents de code (Claude Code) | Acquis |
-| Python | En cours |
-| SQL & bases de données | À venir |
-| Automatisation (n8n) | À venir |
-| IA agentique & RAG | À venir |
+## Projets
 
-### Portfolio
+**[Veille IA automatisée](https://github.com/Thomas-RichardLeclerc/Veille-ia-n8n)**
+Workflow n8n qui collecte des flux RSS, filtre les articles pertinents, les fait résumer par un modèle de langage et envoie un digest quotidien sur Discord.
 
-https://thomas-richardleclerc.github.io
+## Parcours
 
-### Parcours
-
-Bac+3 Commerce, Bac+3 Communication et webmarketing.
-Actuellement en poste, reconversion menée en parallèle.
+Bac+3 Commerce, Bac+3 Communication et webmarketing. Actuellement en poste, reconversion menée en parallèle.
