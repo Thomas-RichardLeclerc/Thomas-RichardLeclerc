@@ -10,7 +10,7 @@ J'apprends en public : chaque compétence travaillée donne lieu à un projet ve
 ## Projets
 
 **[Veille IA automatisée](https://github.com/Thomas-RichardLeclerc/Veille-ia-n8n)**
-Workflow n8n qui collecte des flux RSS, filtre les articles pertinents, les fait résumer par un modèle de langage et envoie un digest quotidien sur Discord.
+Workflow n8n qui collecte des flux RSS, filtre les articles pertinents, les fait résumer par un modèle de langage et envoie un digest quotidien sur Discord. Une base SQLite assure la déduplication : un article déjà traité n'est jamais renvoyé.
 
 ## Parcours
 
